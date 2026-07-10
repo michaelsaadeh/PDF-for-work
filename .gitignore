@@ -1,0 +1,12 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Transient study/render artifacts from tools/render_page.py and tools/crop.py
+# (regenerable from the source scan + tools/, not deliverables)
+_raw_p*.png
+upright_p*.png
+overview_p*.png
+grid_p*.png
+zone_p*.png
+crop_*.png
