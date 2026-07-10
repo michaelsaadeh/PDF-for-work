@@ -10,3 +10,10 @@ overview_p*.png
 grid_p*.png
 zone_p*.png
 crop_*.png
+
+# render intermediates (variant compares, gate previews)
+out_*.pdf
+ra-*.png
+rb-*.png
+rc-*.png
+rfinal-*.png
