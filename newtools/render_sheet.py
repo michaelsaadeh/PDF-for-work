@@ -305,6 +305,12 @@ class R:
             else:
                 self.text(x, y - h / 2 - 10, label, 6.5, anchor="c")
 
+    def term(self, x, y, r=3.2, **_):
+        """module terminal: circle with contained TL->BR diagonal."""
+        self.c.circle(x, y, r, stroke=1, fill=0)
+        d = r * 0.71
+        self.c.line(x - d, y + d, x + d, y - d)
+
     def socket(self, x, y, r=10, **_):
         """socket outlet: circle with two angled pin slots + earth slot."""
         c = self.c

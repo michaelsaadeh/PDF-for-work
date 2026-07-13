@@ -1,0 +1,589 @@
+{
+ "sheet": 6,
+ "project": "FLOUR ELECTRICAL SYSTEM",
+ "title": [
+  "ANALOGUE INPUTS - BIN WEIGHING",
+  "FLOUR PLANT  (ORIG DWG 40633)"
+ ],
+ "date": "13/7/2026",
+ "rev": "A",
+ "elements": [
+  {
+   "type": "box",
+   "x": 150,
+   "y": 120,
+   "w": 150,
+   "h": 640
+  },
+  {
+   "type": "vtext",
+   "x": 178,
+   "y": 330,
+   "s": "ANALOGUE  MODULE",
+   "size": 10
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 730
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 727.5,
+   "s": "TERM 01",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 701
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 698.5,
+   "s": "TERM 02",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 672
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 669.5,
+   "s": "TERM 03",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 643
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 640.5,
+   "s": "TERM 04",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 614
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 611.5,
+   "s": "TERM 05",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 585
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 582.5,
+   "s": "TERM 06",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 556
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 553.5,
+   "s": "TERM 07",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 527
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 524.5,
+   "s": "TERM 08",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 498
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 495.5,
+   "s": "TERM 09",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 469
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 466.5,
+   "s": "TERM 10",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 440
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 437.5,
+   "s": "TERM 11",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 411
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 408.5,
+   "s": "TERM 12",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 382
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 379.5,
+   "s": "TERM 13",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 353
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 350.5,
+   "s": "TERM 14",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 324
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 321.5,
+   "s": "TERM 15",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 295
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 292.5,
+   "s": "TERM 16",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 266
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 263.5,
+   "s": "TERM 17",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 237
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 234.5,
+   "s": "TERM 18",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 208
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 205.5,
+   "s": "TERM 19",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 179
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 176.5,
+   "s": "TERM 20",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 300,
+   "y": 150
+  },
+  {
+   "type": "text",
+   "x": 288,
+   "y": 147.5,
+   "s": "TERM 21",
+   "size": 6.5,
+   "anchor": "r"
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     303.2,
+     730
+    ],
+    [
+     544,
+     730
+    ]
+   ]
+  },
+  {
+   "type": "tagbox",
+   "x": 560,
+   "y": 730,
+   "s": "B.1"
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     576,
+     730
+    ],
+    [
+     720,
+     730
+    ]
+   ]
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     303.2,
+     701
+    ],
+    [
+     544,
+     701
+    ]
+   ]
+  },
+  {
+   "type": "tagbox",
+   "x": 560,
+   "y": 701,
+   "s": "B.2"
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     576,
+     701
+    ],
+    [
+     720,
+     701
+    ]
+   ]
+  },
+  {
+   "type": "screen",
+   "x": 640,
+   "y0": 696,
+   "y1": 735
+  },
+  {
+   "type": "box",
+   "x": 720,
+   "y": 693.5,
+   "w": 170,
+   "h": 44,
+   "lines": [
+    "BIN 1 WEIGHT",
+    "SIGNAL 4-20mA",
+    "FROM GEDGE SYSTEM"
+   ],
+   "size": 6.5
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     303.2,
+     672
+    ],
+    [
+     544,
+     672
+    ]
+   ]
+  },
+  {
+   "type": "tagbox",
+   "x": 560,
+   "y": 672,
+   "s": "B.3"
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     576,
+     672
+    ],
+    [
+     720,
+     672
+    ]
+   ]
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     303.2,
+     643
+    ],
+    [
+     544,
+     643
+    ]
+   ]
+  },
+  {
+   "type": "tagbox",
+   "x": 560,
+   "y": 643,
+   "s": "B.4"
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     576,
+     643
+    ],
+    [
+     720,
+     643
+    ]
+   ]
+  },
+  {
+   "type": "screen",
+   "x": 640,
+   "y0": 638,
+   "y1": 677
+  },
+  {
+   "type": "box",
+   "x": 720,
+   "y": 635.5,
+   "w": 170,
+   "h": 44,
+   "lines": [
+    "BIN 2 WEIGHT",
+    "SIGNAL 4-20mA",
+    "FROM GEDGE SYSTEM"
+   ],
+   "size": 6.5
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     303.2,
+     585
+    ],
+    [
+     544,
+     585
+    ]
+   ]
+  },
+  {
+   "type": "tagbox",
+   "x": 560,
+   "y": 585,
+   "s": "B.5"
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     576,
+     585
+    ],
+    [
+     720,
+     585
+    ]
+   ]
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     303.2,
+     556
+    ],
+    [
+     544,
+     556
+    ]
+   ]
+  },
+  {
+   "type": "tagbox",
+   "x": 560,
+   "y": 556,
+   "s": "B.6"
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     576,
+     556
+    ],
+    [
+     720,
+     556
+    ]
+   ]
+  },
+  {
+   "type": "screen",
+   "x": 640,
+   "y0": 551,
+   "y1": 590
+  },
+  {
+   "type": "box",
+   "x": 720,
+   "y": 548.5,
+   "w": 170,
+   "h": 44,
+   "lines": [
+    "BIN 3 WEIGHT",
+    "SIGNAL 4-20mA",
+    "FROM GEDGE SYSTEM"
+   ],
+   "size": 6.5
+  },
+  {
+   "type": "text",
+   "x": 640,
+   "y": 756,
+   "s": "CABLE B",
+   "size": 7,
+   "anchor": "c"
+  },
+  {
+   "type": "text",
+   "x": 316,
+   "y": 611.5,
+   "s": "NOT USED",
+   "size": 6.5
+  },
+  {
+   "type": "text",
+   "x": 316,
+   "y": 176.5,
+   "s": "MODULE COMMON",
+   "size": 6.5
+  },
+  {
+   "type": "text",
+   "x": 316,
+   "y": 147.5,
+   "s": "MODULE COMMON",
+   "size": 6.5
+  },
+  {
+   "type": "note",
+   "x": 580,
+   "y": 170,
+   "size": 7,
+   "dy": 11,
+   "lines": [
+    "SCREENED CABLE",
+    "EARTHED AT",
+    "MAIN PANEL ONLY"
+   ]
+  }
+ ]
+}

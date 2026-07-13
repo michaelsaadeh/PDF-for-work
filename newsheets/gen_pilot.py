@@ -67,7 +67,11 @@ E.append(dict(type="table", x=70, y=380, title="VERIFICATION REGISTER",
                      "CAPTIONED 'STOP' (ADDED)"],
                     ["V3", "4", "2-SPEED SCREW FEEDER GROUP CAPTIONED MAIN=C4 STAR=C5 DELTA=C6 -",
                      "PENDING - CHECK ON SITE"],
-                    ["", "", "SAME TAGS AS MEAL BLOWER GROUP (DUPLICATION IN 1990 ORIGINAL)", ""]]))
+                    ["", "", "SAME TAGS AS MEAL BLOWER GROUP (DUPLICATION IN 1990 ORIGINAL)", ""],
+                    ["V4", "5", "RACK ROW FUSE TAGS: ROWS 1-2 COULD READ 'XL.1/XL.2' OR 'X1.1/X1.2'",
+                     "DRAWN X1.1/X1.2 - CONFIRM"],
+                    ["V5", "5", "CONTROL FUSE SUPPLY SIDE NOT DRAWN ON 1990 ORIGINAL",
+                     "LEFT OPEN, AS ORIGINAL"]]))
 dump(sheet(2, ["GENERAL NOTES"], E), "sheet02.json")
 
 # ===================================================== sheet 3 DRAWING LIST
