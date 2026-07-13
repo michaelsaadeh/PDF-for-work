@@ -1,0 +1,41 @@
+{
+ "sheet": 1,
+ "project": "FLOUR ELECTRICAL SYSTEM",
+ "title": [
+  "TITLE"
+ ],
+ "date": "13/7/2026",
+ "rev": "A",
+ "elements": [
+  {
+   "type": "bigtitle",
+   "x": 595.0,
+   "y": 520,
+   "s": "FLOUR ELECTRICAL SYSTEM",
+   "size": 40
+  },
+  {
+   "type": "bigtitle",
+   "x": 595.0,
+   "y": 455,
+   "s": "ELECTRICAL SCHEMATICS",
+   "size": 30
+  },
+  {
+   "type": "text",
+   "x": 595.0,
+   "y": 330,
+   "s": "FLOUR PLANT  &  INGREDIENTS SYSTEM  -  QB AUST. BURLEIGH GARDENS",
+   "size": 12,
+   "anchor": "c"
+  },
+  {
+   "type": "text",
+   "x": 595.0,
+   "y": 300,
+   "s": "REDRAWN FROM 1990 SCANNED ORIGINALS (JOB 4063 / J-N.4069) AND HAND-DRAWN ADDENDA",
+   "size": 10,
+   "anchor": "c"
+  }
+ ]
+}

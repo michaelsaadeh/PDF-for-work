@@ -17,3 +17,7 @@ ra-*.png
 rb-*.png
 rc-*.png
 rfinal-*.png
+
+# new-style intermediates
+newsheets/out_s*.pdf
+newsheets/pv*.png

@@ -1,0 +1,184 @@
+{
+ "sheet": 3,
+ "project": "FLOUR ELECTRICAL SYSTEM",
+ "title": [
+  "DRAWING LIST"
+ ],
+ "date": "13/7/2026",
+ "rev": "A",
+ "elements": [
+  {
+   "type": "table",
+   "x": 200,
+   "y": 795,
+   "title": "DRAWING LIST",
+   "widths": [
+    70,
+    550,
+    170
+   ],
+   "rh": 21,
+   "size": 8,
+   "hsize": 8.5,
+   "rows": [
+    [
+     "SHEET",
+     "TITLE",
+     "ORIGINAL DWG"
+    ],
+    [
+     "1",
+     "TITLE",
+     "-"
+    ],
+    [
+     "2",
+     "GENERAL NOTES",
+     "-"
+    ],
+    [
+     "3",
+     "DRAWING LIST",
+     "-"
+    ],
+    [
+     "4",
+     "FLOUR PLANT - POWER, MOTOR STARTERS 1",
+     "40631"
+    ],
+    [
+     "5",
+     "FLOUR PLANT - POWER 2 & CONTROL SUPPLY",
+     "40632"
+    ],
+    [
+     "6",
+     "FLOUR PLANT - ANALOGUE INPUTS, BIN WEIGHING",
+     "40633"
+    ],
+    [
+     "7",
+     "FLOUR PLANT - PLC INPUTS 1",
+     "40634"
+    ],
+    [
+     "8",
+     "FLOUR PLANT - PLC INPUTS 2",
+     "40635"
+    ],
+    [
+     "9",
+     "FLOUR PLANT - PLC OUTPUTS 1",
+     "40636"
+    ],
+    [
+     "10",
+     "FLOUR PLANT - PLC OUTPUTS 2",
+     "40637"
+    ],
+    [
+     "11",
+     "FLOUR PLANT - E-STOP CIRCUIT (2020 ADDENDUM)",
+     "HAND-DRAWN"
+    ],
+    [
+     "12",
+     "SPARE",
+     "-"
+    ],
+    [
+     "13",
+     "INGREDIENTS - POWER, MOTOR STARTERS 1",
+     "4069-1"
+    ],
+    [
+     "14",
+     "INGREDIENTS - POWER 2 & CONTROL SUPPLY",
+     "4069-2"
+    ],
+    [
+     "15",
+     "INGREDIENTS - CONTROL, INCORPORATORS",
+     "4069-3"
+    ],
+    [
+     "16",
+     "INGREDIENTS - CONTROL, REFRIG VALVES / AUGERS / SIFTERS",
+     "4069-4"
+    ],
+    [
+     "17",
+     "INGREDIENTS - PLC OUTPUTS 1, SELECTOR VALVES",
+     "4069-5"
+    ],
+    [
+     "18",
+     "INGREDIENTS - PLC OUTPUTS 1 CONT, PUMPS & WATER",
+     "4069-6"
+    ],
+    [
+     "19",
+     "INGREDIENTS - PLC OUTPUTS 2, PRODUCT VALVES",
+     "4069-7"
+    ],
+    [
+     "20",
+     "INGREDIENTS - PLC OUTPUTS 3, STATUS LAMPS",
+     "4069-8"
+    ],
+    [
+     "21",
+     "INGREDIENTS - PLC INPUTS 1",
+     "4069-9"
+    ],
+    [
+     "22",
+     "INGREDIENTS - PLC INPUTS 2",
+     "4069-10"
+    ],
+    [
+     "23",
+     "INGREDIENTS - PLC INPUTS 3",
+     "4069-11"
+    ],
+    [
+     "24",
+     "INGREDIENTS - PRODUCT VALVE MICROSWITCHES 1",
+     "4069-12"
+    ],
+    [
+     "25",
+     "INGREDIENTS - PRODUCT VALVE MICROSWITCHES 2",
+     "4069-13"
+    ],
+    [
+     "26",
+     "INGREDIENTS - COUNTER & FLOW TRANSDUCER",
+     "4069-14"
+    ],
+    [
+     "27",
+     "INGREDIENTS - PLC LOGIC, FLOUR PLANT FAULT",
+     "HAND-DRAWN"
+    ],
+    [
+     "28",
+     "SPARE",
+     "-"
+    ],
+    [
+     "29",
+     "SPARE",
+     "-"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "x": 200,
+   "y": 115,
+   "s": "NOTE: ORIGINAL SHEETS 4069-15 AND 4069-16 WERE NOT IN THE SCAN - COVERED BY SPARE SHEETS.",
+   "size": 8
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "sheet": 2,
+ "project": "FLOUR ELECTRICAL SYSTEM",
+ "title": [
+  "GENERAL NOTES"
+ ],
+ "date": "13/7/2026",
+ "rev": "A",
+ "elements": [
+  {
+   "type": "header",
+   "x": 595.0,
+   "y": 770,
+   "s": "GENERAL NOTES",
+   "size": 11
+  },
+  {
+   "type": "note",
+   "x": 70,
+   "y": 720,
+   "size": 8,
+   "dy": 13,
+   "lines": [
+    "1. WIRE COLOUR ALLOCATION (AS ORIGINAL 1990 DRAWINGS)",
+    "      - 3 PHASE:  RED / WHITE / BLUE",
+    "      - NEUTRAL:  BLACK",
+    "      - 24V AC CONTROL:  A = RED,  B = BROWN,  C = BLACK  (24V COM)",
+    "",
+    "2. CONTROL SUPPLIES",
+    "      - 240/110V CONTROL TRANSFORMER  (RACK SUPPLY VIA CONTROL FUSE No 2)",
+    "      - 230/24V 150VA TRANSFORMER  (24V AC CONTROL RAILS A / B / C)",
+    "",
+    "3. TAGS:  X5-nn FUSE/TERMINAL TAGS, C-n CONTACTORS, D/L = OVERLOAD CONTACT,",
+    "      R-n RELAYS AND ORIGINAL WIRE NUMBERS ARE RETAINED UNCHANGED FROM THE",
+    "      1990 DRAWINGS SO THE PANEL AS WIRED CAN BE CROSS-CHECKED DIRECTLY.",
+    "      MODERN NET LABELS AND SHEET.GRID CROSS-REFERENCES ARE ADDED.",
+    "",
+    "4. CROSS-REFERENCES ARE SHOWN AS (SHEET.GRID), E.G. (14.B3).",
+    "",
+    "5. SPARE SHEETS ARE DISTRIBUTED THROUGH THE SET FOR FUTURE CIRCUITS.",
+    "",
+    "6. ITEMS ILLEGIBLE IN THE SOURCE SCAN ARE LISTED IN THE VERIFICATION",
+    "      REGISTER BELOW AND MARKED ON THE AFFECTED SHEET; CONFIRM ON SITE."
+   ]
+  },
+  {
+   "type": "table",
+   "x": 70,
+   "y": 380,
+   "title": "VERIFICATION REGISTER",
+   "widths": [
+    60,
+    110,
+    430,
+    320
+   ],
+   "rh": 16,
+   "rows": [
+    [
+     "ITEM",
+     "SHEET",
+     "DESCRIPTION",
+     "STATUS"
+    ],
+    [
+     "V1",
+     "16",
+     "RUNG 1 FUSE TAG READS 'X5-  ' - SUFFIX ILLEGIBLE IN SCAN",
+     "PENDING RULING"
+    ],
+    [
+     "V2",
+     "16",
+     "2ND STOP BUTTONS RUNGS C3/C5 UNLABELLED ON ORIGINAL",
+     "PENDING RULING"
+    ]
+   ]
+  }
+ ]
+}
