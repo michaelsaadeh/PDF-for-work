@@ -23,13 +23,13 @@ conventions (do not re-ask):
 - [x] 3  DRAWING LIST (draft)       (gen_pilot.py)
 - [x] 4  <- p2  40631 QB power 1    (gen_s04.py)
 - [x] 5  <- p3  40632 QB power 2 + control supply (gen_s05.py)
-- [ ] 6  <- p4  40633 QB analogue inputs (bin weighing)
-- [ ] 7  <- p5  40634 QB PLC inputs 1
-- [ ] 8  <- p6  40635 QB PLC inputs 2
-- [ ] 9  <- p7  40636 QB PLC outputs 1 (handwritten mods p7!)
-- [ ] 10 <- p8  40637 QB PLC outputs 2
-- [ ] 11 <- p24 hand-drawn 2020 E-stop / wash bay circuit
-- [ ] 12 SPARE
+- [x] 6  <- p4  40633 QB analogue inputs (bin weighing)
+- [x] 7  <- p5  40634 QB PLC inputs 1
+- [x] 8  <- p6  40635 QB PLC inputs 2
+- [x] 9  <- p7  40636 QB PLC outputs 1 (handwritten mods p7!)
+- [x] 10 <- p8  40637 QB PLC outputs 2
+- [x] 11 <- p24 hand-drawn 2020 E-stop / wash bay circuit
+- [x] 12 SPARE
 - [ ] 13 <- p9  4069-1 ING power 1
 - [ ] 14 <- p10 4069-2 ING power 2 + control (inventory_p10.md has full data!)
 - [ ] 15 <- p11 4069-3 ING control incorporators (handwritten WASH BAY notes)

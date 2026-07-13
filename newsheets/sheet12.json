@@ -1,0 +1,26 @@
+{
+ "sheet": 12,
+ "project": "FLOUR ELECTRICAL SYSTEM",
+ "title": [
+  "SPARE"
+ ],
+ "date": "13/7/2026",
+ "rev": "A",
+ "elements": [
+  {
+   "type": "bigtitle",
+   "x": 595,
+   "y": 450,
+   "s": "SPARE",
+   "size": 36
+  },
+  {
+   "type": "text",
+   "x": 595,
+   "y": 400,
+   "s": "RESERVED FOR FUTURE CIRCUITS",
+   "size": 10,
+   "anchor": "c"
+  }
+ ]
+}

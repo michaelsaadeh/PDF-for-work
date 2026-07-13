@@ -1,0 +1,590 @@
+{
+ "sheet": 8,
+ "project": "FLOUR ELECTRICAL SYSTEM",
+ "title": [
+  "PLC INPUTS 2",
+  "FLOUR PLANT  (ORIG DWG 40635)"
+ ],
+ "date": "13/7/2026",
+ "rev": "A",
+ "elements": [
+  {
+   "type": "box",
+   "x": 150,
+   "y": 180,
+   "w": 130,
+   "h": 560
+  },
+  {
+   "type": "vtext",
+   "x": 180,
+   "y": 280,
+   "s": "IND  INPUT  MODULE",
+   "size": 10
+  },
+  {
+   "type": "term",
+   "x": 280,
+   "y": 700
+  },
+  {
+   "type": "term",
+   "x": 280,
+   "y": 684
+  },
+  {
+   "type": "term",
+   "x": 280,
+   "y": 668
+  },
+  {
+   "type": "term",
+   "x": 280,
+   "y": 652
+  },
+  {
+   "type": "text",
+   "x": 290,
+   "y": 676,
+   "s": "NOT USED",
+   "size": 6
+  },
+  {
+   "type": "term",
+   "x": 280,
+   "y": 600
+  },
+  {
+   "type": "text",
+   "x": 272,
+   "y": 597.5,
+   "s": "TERM 00",
+   "size": 6,
+   "anchor": "r"
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     283.2,
+     600
+    ],
+    [
+     549,
+     600
+    ]
+   ]
+  },
+  {
+   "type": "netlabel",
+   "x": 330,
+   "y": 600,
+   "s": "300"
+  },
+  {
+   "type": "c_no",
+   "x": 560,
+   "y": 600
+  },
+  {
+   "type": "text",
+   "x": 560,
+   "y": 610,
+   "s": "C5",
+   "size": 6,
+   "anchor": "c"
+  },
+  {
+   "type": "text",
+   "x": 584,
+   "y": 610,
+   "s": "BLOWER 2 DELTA ON",
+   "size": 6
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     571,
+     600
+    ],
+    [
+     860,
+     600
+    ]
+   ]
+  },
+  {
+   "type": "jdot",
+   "x": 860,
+   "y": 600
+  },
+  {
+   "type": "term",
+   "x": 280,
+   "y": 560
+  },
+  {
+   "type": "text",
+   "x": 272,
+   "y": 557.5,
+   "s": "TERM 01",
+   "size": 6,
+   "anchor": "r"
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     283.2,
+     560
+    ],
+    [
+     549,
+     560
+    ]
+   ]
+  },
+  {
+   "type": "netlabel",
+   "x": 330,
+   "y": 560,
+   "s": "301"
+  },
+  {
+   "type": "c_no",
+   "x": 560,
+   "y": 560
+  },
+  {
+   "type": "text",
+   "x": 560,
+   "y": 570,
+   "s": "C4",
+   "size": 6,
+   "anchor": "c"
+  },
+  {
+   "type": "text",
+   "x": 584,
+   "y": 570,
+   "s": "BLOWER 2 STAR ON",
+   "size": 6
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     571,
+     560
+    ],
+    [
+     860,
+     560
+    ]
+   ]
+  },
+  {
+   "type": "jdot",
+   "x": 860,
+   "y": 560
+  },
+  {
+   "type": "term",
+   "x": 280,
+   "y": 520
+  },
+  {
+   "type": "text",
+   "x": 272,
+   "y": 517.5,
+   "s": "TERM 02",
+   "size": 6,
+   "anchor": "r"
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     283.2,
+     520
+    ],
+    [
+     549,
+     520
+    ]
+   ]
+  },
+  {
+   "type": "netlabel",
+   "x": 330,
+   "y": 520,
+   "s": "302"
+  },
+  {
+   "type": "c_no",
+   "x": 560,
+   "y": 520
+  },
+  {
+   "type": "text",
+   "x": 560,
+   "y": 530,
+   "s": "C12",
+   "size": 6,
+   "anchor": "c"
+  },
+  {
+   "type": "text",
+   "x": 584,
+   "y": 530,
+   "s": "BLOWER 2 MAIN ON",
+   "size": 6
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     571,
+     520
+    ],
+    [
+     860,
+     520
+    ]
+   ]
+  },
+  {
+   "type": "jdot",
+   "x": 860,
+   "y": 520
+  },
+  {
+   "type": "term",
+   "x": 280,
+   "y": 480
+  },
+  {
+   "type": "text",
+   "x": 272,
+   "y": 477.5,
+   "s": "TERM 03",
+   "size": 6,
+   "anchor": "r"
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     283.2,
+     480
+    ],
+    [
+     549,
+     480
+    ]
+   ]
+  },
+  {
+   "type": "netlabel",
+   "x": 330,
+   "y": 480,
+   "s": "303"
+  },
+  {
+   "type": "c_no",
+   "x": 560,
+   "y": 480
+  },
+  {
+   "type": "text",
+   "x": 560,
+   "y": 490,
+   "s": "C9",
+   "size": 6,
+   "anchor": "c"
+  },
+  {
+   "type": "text",
+   "x": 584,
+   "y": 490,
+   "s": "BIN 2 DISCHARGER",
+   "size": 6
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     571,
+     480
+    ],
+    [
+     860,
+     480
+    ]
+   ]
+  },
+  {
+   "type": "jdot",
+   "x": 860,
+   "y": 480
+  },
+  {
+   "type": "term",
+   "x": 280,
+   "y": 440
+  },
+  {
+   "type": "text",
+   "x": 272,
+   "y": 437.5,
+   "s": "TERM 04",
+   "size": 6,
+   "anchor": "r"
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     283.2,
+     440
+    ],
+    [
+     549,
+     440
+    ]
+   ]
+  },
+  {
+   "type": "netlabel",
+   "x": 330,
+   "y": 440,
+   "s": "304"
+  },
+  {
+   "type": "c_no",
+   "x": 560,
+   "y": 440
+  },
+  {
+   "type": "text",
+   "x": 560,
+   "y": 450,
+   "s": "C18",
+   "size": 6,
+   "anchor": "c"
+  },
+  {
+   "type": "text",
+   "x": 584,
+   "y": 450,
+   "s": "BIN 1 DISCHARGER",
+   "size": 6
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     571,
+     440
+    ],
+    [
+     860,
+     440
+    ]
+   ]
+  },
+  {
+   "type": "jdot",
+   "x": 860,
+   "y": 440
+  },
+  {
+   "type": "term",
+   "x": 280,
+   "y": 400
+  },
+  {
+   "type": "text",
+   "x": 272,
+   "y": 397.5,
+   "s": "TERM 05",
+   "size": 6,
+   "anchor": "r"
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     283.2,
+     400
+    ],
+    [
+     549,
+     400
+    ]
+   ]
+  },
+  {
+   "type": "netlabel",
+   "x": 330,
+   "y": 400,
+   "s": "305"
+  },
+  {
+   "type": "c_no",
+   "x": 560,
+   "y": 400
+  },
+  {
+   "type": "text",
+   "x": 584,
+   "y": 410,
+   "s": "BIN 3 DISCHARGER",
+   "size": 6
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     571,
+     400
+    ],
+    [
+     860,
+     400
+    ]
+   ]
+  },
+  {
+   "type": "jdot",
+   "x": 860,
+   "y": 400
+  },
+  {
+   "type": "term",
+   "x": 280,
+   "y": 360
+  },
+  {
+   "type": "text",
+   "x": 272,
+   "y": 357.5,
+   "s": "TERM 06",
+   "size": 6,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 280,
+   "y": 336
+  },
+  {
+   "type": "text",
+   "x": 272,
+   "y": 333.5,
+   "s": "TERM 07",
+   "size": 6,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 280,
+   "y": 312
+  },
+  {
+   "type": "text",
+   "x": 272,
+   "y": 309.5,
+   "s": "TERM 10",
+   "size": 6,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 280,
+   "y": 288
+  },
+  {
+   "type": "text",
+   "x": 272,
+   "y": 285.5,
+   "s": "TERM 11",
+   "size": 6,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 280,
+   "y": 264
+  },
+  {
+   "type": "text",
+   "x": 272,
+   "y": 261.5,
+   "s": "TERM 12",
+   "size": 6,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 280,
+   "y": 240
+  },
+  {
+   "type": "text",
+   "x": 272,
+   "y": 237.5,
+   "s": "TERM 13",
+   "size": 6,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 280,
+   "y": 216
+  },
+  {
+   "type": "text",
+   "x": 272,
+   "y": 213.5,
+   "s": "TERM 14",
+   "size": 6,
+   "anchor": "r"
+  },
+  {
+   "type": "term",
+   "x": 280,
+   "y": 192
+  },
+  {
+   "type": "text",
+   "x": 272,
+   "y": 189.5,
+   "s": "TERM 15",
+   "size": 6,
+   "anchor": "r"
+  },
+  {
+   "type": "wire",
+   "pts": [
+    [
+     860,
+     600
+    ],
+    [
+     860,
+     160
+    ]
+   ]
+  },
+  {
+   "type": "arrow",
+   "x": 860,
+   "y": 158,
+   "dir": "down",
+   "label": "A  24VAC FEED",
+   "ref": "5.F5"
+  }
+ ]
+}

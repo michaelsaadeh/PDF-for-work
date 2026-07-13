@@ -71,7 +71,14 @@ E.append(dict(type="table", x=70, y=380, title="VERIFICATION REGISTER",
                     ["V4", "5", "RACK ROW FUSE TAGS: ROWS 1-2 COULD READ 'XL.1/XL.2' OR 'X1.1/X1.2'",
                      "DRAWN X1.1/X1.2 - CONFIRM"],
                     ["V5", "5", "CONTROL FUSE SUPPLY SIDE NOT DRAWN ON 1990 ORIGINAL",
-                     "LEFT OPEN, AS ORIGINAL"]]))
+                     "LEFT OPEN, AS ORIGINAL"],
+                    ["V6", "7", "IN-LINE COMPONENT IN 24VAC RETURN BUS UNLABELLED ON ORIGINAL",
+                     "NOT DRAWN - CHECK ON SITE"],
+                    ["V7", "8", "TERM 05 STATUS CONTACT UNTAGGED ON ORIGINAL (LIKELY C19)",
+                     "DRAWN UNTAGGED"],
+                    ["V8", "8", "BLOWER 2 STATUS TAGS (C5 DELTA / C4 STAR / C12 MAIN) CONTRADICT",
+                     "AS ORIGINAL - CHECK SITE"],
+                    ["", "", "POWER SHEET 4 (MAIN=C4, DELTA=C5, STAR=C6; C12=BIN 2 DISCH AUGER)", ""]]))
 dump(sheet(2, ["GENERAL NOTES"], E), "sheet02.json")
 
 # ===================================================== sheet 3 DRAWING LIST
