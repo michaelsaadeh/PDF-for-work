@@ -61,10 +61,13 @@ E.append(dict(type="note", x=70, y=720, size=8, dy=13, lines=[
 E.append(dict(type="table", x=70, y=380, title="VERIFICATION REGISTER",
               widths=[60, 110, 430, 320], rh=16,
               rows=[["ITEM", "SHEET", "DESCRIPTION", "STATUS"],
-                    ["V1", "16", "RUNG 1 FUSE TAG READS 'X5-  ' - SUFFIX ILLEGIBLE IN SCAN",
-                     "PENDING RULING"],
+                    ["V1", "16", "RUNG 1 FUSE TAG ILLEGIBLE - DRAWN AS X5-32* (INFERRED FROM SEQUENCE)",
+                     "CONFIRM ON SITE"],
                     ["V2", "16", "2ND STOP BUTTONS RUNGS C3/C5 UNLABELLED ON ORIGINAL",
-                     "PENDING RULING"]]))
+                     "CAPTIONED 'STOP' (ADDED)"],
+                    ["V3", "4", "2-SPEED SCREW FEEDER GROUP CAPTIONED MAIN=C4 STAR=C5 DELTA=C6 -",
+                     "PENDING - CHECK ON SITE"],
+                    ["", "", "SAME TAGS AS MEAL BLOWER GROUP (DUPLICATION IN 1990 ORIGINAL)", ""]]))
 dump(sheet(2, ["GENERAL NOTES"], E), "sheet02.json")
 
 # ===================================================== sheet 3 DRAWING LIST
@@ -123,7 +126,7 @@ Y1, Y2, Y3 = 740, 665, 590              # valve rungs
 YC = [500, 385, 270, 155]               # C3, C5, C4, C6 rungs
 
 # ---------------- valve rungs 1-3
-valves = [(Y1, "REFRIDGE VALVE TANK#1", "12", "X5-?", "REFRIDGE VALVE #2"),
+valves = [(Y1, "REFRIDGE VALVE TANK#1", "12", "X5-32*", "REFRIDGE VALVE #2"),
           (Y2, "REFRIDGE VALVE TANK#3", "13", "X5-33", "REFRIDGE VALVE #3"),
           (Y3, "REFRIDGE VALVE TANK#4", "14", "X5-34", "REFRIDGE VALVE #4")]
 for y, sw, wn, fuse, valve in valves:
@@ -152,9 +155,9 @@ for y, sw, wn, fuse, valve in valves:
 # ---------------- C rungs
 crungs = [
     dict(x5=("X5-35", "X5-36", "X5-37", "X5-38"), wn=("15", "15A", "15B", "15C", "15E"),
-         stoplbl=None, ilk=None, dl="D/L C3", coil="C3", lamp="AUGER #1"),
+         stoplbl="STOP", ilk=None, dl="D/L C3", coil="C3", lamp="AUGER #1"),
     dict(x5=("X5-39", "X5-40", "X5-41", "X5-42"), wn=("16", "16A", "16B", "16C", "16E"),
-         stoplbl=None, ilk="C3", dl="D/L C5", coil="C5", lamp="SIFTER #1"),
+         stoplbl="STOP", ilk="C3", dl="D/L C5", coil="C5", lamp="SIFTER #1"),
     dict(x5=("X5-43", "X5-44", "X5-45", "X5-46"), wn=("17", "17A", "17B", "17C", "17E"),
          stoplbl="STOP", ilk=None, dl="D/L C4", coil="C4", lamp="AUGER #2"),
     dict(x5=("X5-47", "X5-48", "X5-49", "X5-50"), wn=("18", "18A", "18B", "18C", "18E"),
@@ -231,6 +234,8 @@ for r, y in zip(crungs, YC):
     E.append(dict(type="text", x=XCOIL + 15, y=yl - 22, s=r["lamp"], size=6.5, anchor="c"))
     E.append(dict(type="wire", pts=[[XCOIL + 22, yl], [XN, yl]]))
     E.append(dict(type="jdot", x=XN, y=yl))
+
+E.append(dict(type="text", x=70, y=88, s="* INFERRED READING - SEE VERIFICATION REGISTER, SHEET 2", size=7))
 
 dump(sheet(16, ["CONTROL CIRCUIT", "REFRIG VALVES / AUGERS / SIFTERS"], E),
      "sheet16.json")

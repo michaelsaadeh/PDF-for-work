@@ -293,6 +293,26 @@ class R:
     def screen(self, x, y0, y1, r=8, **_):
         self.c.arc(x - r, y0, x + r, y1, -60, 120)
 
+    def hfuse(self, x, y, w=34, h=11, label=None, above=True, **_):
+        """fuse body on a horizontal wire; optional caption above."""
+        self.c.rect(x - w / 2, y - h / 2, w, h, stroke=1, fill=0)
+        self.c.line(x - w / 2 + 5, y, x - 3, y)
+        self.c.line(x - 3, y, x + 3, y + 3.2)
+        self.c.line(x + 3, y, x + w / 2 - 5, y)
+        if label:
+            if above:
+                self.text(x, y + h / 2 + 4, label, 6.5, anchor="c")
+            else:
+                self.text(x, y - h / 2 - 10, label, 6.5, anchor="c")
+
+    def socket(self, x, y, r=10, **_):
+        """socket outlet: circle with two angled pin slots + earth slot."""
+        c = self.c
+        c.circle(x, y, r, stroke=1, fill=0)
+        c.line(x - 6, y + 2.8, x - 2.8, y + 6)
+        c.line(x + 6, y + 2.8, x + 2.8, y + 6)
+        c.line(x, y - 2.8, x, y - 7)
+
     def resistor(self, x0, x1, y, label=None, **_):
         c = self.c
         h = 4.5

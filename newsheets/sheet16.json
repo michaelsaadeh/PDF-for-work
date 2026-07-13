@@ -118,7 +118,7 @@
    "type": "tagbox",
    "x": 560,
    "y": 740,
-   "s": "X5-?"
+   "s": "X5-32*"
   },
   {
    "type": "wire",
@@ -647,6 +647,14 @@
    "y": 500
   },
   {
+   "type": "text",
+   "x": 440,
+   "y": 484,
+   "s": "STOP",
+   "size": 6,
+   "anchor": "c"
+  },
+  {
    "type": "wire",
    "pts": [
     [
@@ -1097,6 +1105,14 @@
    "type": "pb_nc",
    "x": 440,
    "y": 385
+  },
+  {
+   "type": "text",
+   "x": 440,
+   "y": 369,
+   "s": "STOP",
+   "size": 6,
+   "anchor": "c"
   },
   {
    "type": "wire",
@@ -2416,6 +2432,13 @@
    "type": "jdot",
    "x": 1120,
    "y": 125
+  },
+  {
+   "type": "text",
+   "x": 70,
+   "y": 88,
+   "s": "* INFERRED READING - SEE VERIFICATION REGISTER, SHEET 2",
+   "size": 7
   }
  ]
 }

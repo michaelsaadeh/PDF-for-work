@@ -65,14 +65,26 @@
     [
      "V1",
      "16",
-     "RUNG 1 FUSE TAG READS 'X5-  ' - SUFFIX ILLEGIBLE IN SCAN",
-     "PENDING RULING"
+     "RUNG 1 FUSE TAG ILLEGIBLE - DRAWN AS X5-32* (INFERRED FROM SEQUENCE)",
+     "CONFIRM ON SITE"
     ],
     [
      "V2",
      "16",
      "2ND STOP BUTTONS RUNGS C3/C5 UNLABELLED ON ORIGINAL",
-     "PENDING RULING"
+     "CAPTIONED 'STOP' (ADDED)"
+    ],
+    [
+     "V3",
+     "4",
+     "2-SPEED SCREW FEEDER GROUP CAPTIONED MAIN=C4 STAR=C5 DELTA=C6 -",
+     "PENDING - CHECK ON SITE"
+    ],
+    [
+     "",
+     "",
+     "SAME TAGS AS MEAL BLOWER GROUP (DUPLICATION IN 1990 ORIGINAL)",
+     ""
     ]
    ]
   }
